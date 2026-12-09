@@ -39,6 +39,9 @@ The GitHub repositories have been created in support of the Wacom Developer Rela
 | [SDK for multi-display: Windows](https://github.com/Wacom-Developer/sdk-for-multi-display)                           | Multi-display SDK sample code - Windows    |
 |                                                                                                                      |                                            |
 | [SDK for verification: Windows](https://github.com/Wacom-Developer/gsv-sdk-windows)                                  | Verification SDK sample code - Windows     |
+|                                                                                                                      |                                            |
+| [SDK for PDF: Windows](https://github.com/Wacom-Developer/sdk-for-pdf-windows)                           | PDF SDK sample code - Windows        |
+| [SDK for PDF: Android](https://github.com/Wacom-Developer/sdk-for-pdf-android)                           | PDF SDK sample code - Android        |
 
 ### Non-Developer Relations Repositories
 
