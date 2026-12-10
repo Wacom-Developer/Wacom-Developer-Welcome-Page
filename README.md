@@ -40,8 +40,8 @@ The GitHub repositories have been created in support of the Wacom Developer Rela
 |                                                                                                                      |                                            |
 | [SDK for verification: Windows](https://github.com/Wacom-Developer/gsv-sdk-windows)                                  | Verification SDK sample code - Windows     |
 |                                                                                                                      |                                            |
-| [SDK for PDF: Windows](https://github.com/Wacom-Developer/sdk-for-pdf-windows)                           | PDF SDK sample code - Windows        |
-| [SDK for PDF: Android](https://github.com/Wacom-Developer/sdk-for-pdf-android)                           | PDF SDK sample code - Android        |
+| [SDK for PDF: Windows](https://github.com/Wacom-Developer/sdk-for-pdf-windows)                                       | PDF SDK sample code - Windows              |
+| [SDK for PDF: Android](https://github.com/Wacom-Developer/sdk-for-pdf-android)                                       | PDF SDK sample code - Android              |
 
 ### Non-Developer Relations Repositories
 
@@ -55,13 +55,13 @@ The GitHub repositories have been created in support of the Wacom Developer Rela
 
 ### Discontinued Developer Relations Sites
 
-| Repository                                                                                                           | Description                        |
-| -------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
-| [Wacom Device Kit: Bluetooth Stylus SDK for iOS](https://github.com/Wacom-Developer/bluetooth-stylus-sdk-ios)        | Bluetooth Stylus SDK for iOS       |
-| [Wacom Device Kit: iOS](https://github.com/Wacom-Developer/wacom-device-kit-ios)                                     | Mobile Stylus SDK for iOS          |
-|                                                                                                                      |                                    |
-| [SDK for ink: iOS](https://github.com/Wacom-Developer/sdk-for-ink-ios)                                               | WILL SDK for ink sample code - iOS |
-| [WILL XR Ink for Unity](https://github.com/Wacom-Developer/will3-3d-rendering-unity)                                 | WILL Ink Unity component           |
+| Repository                                                                                                    | Description                        |
+| ------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
+| [Wacom Device Kit: Bluetooth Stylus SDK for iOS](https://github.com/Wacom-Developer/bluetooth-stylus-sdk-ios) | Bluetooth Stylus SDK for iOS       |
+| [Wacom Device Kit: iOS](https://github.com/Wacom-Developer/wacom-device-kit-ios)                              | Mobile Stylus SDK for iOS          |
+|                                                                                                               |                                    |
+| [SDK for ink: iOS](https://github.com/Wacom-Developer/sdk-for-ink-ios)                                        | WILL SDK for ink sample code - iOS |
+| [WILL XR Ink for Unity](https://github.com/Wacom-Developer/will3-3d-rendering-unity)                          | WILL Ink Unity component           |
 
 ## Developer Relations Site
 
@@ -103,7 +103,7 @@ Use the download icon to download a zip file containing the SDK binaries and api
 
 ### Support Procedure
 
-For technical support with any of the products follow the link to [Wacom Developer Support](https://developer-support.wacom.com/z)
+For technical support with any of the products follow the link to [Wacom Developer Support](https://developer-support.wacom.com/)
 
 The link references the Wacom Developer support website with FAQ and form to submit a support request. To access the dashboard and track your request we recommend login with your Wacom ID.
 
