@@ -75,19 +75,19 @@ Access the Wacom Developer Relations site here: https://developer.wacom.com
 
 To get the full benefits of using Wacom Developer Relations first login to the site:
 
-![login](media/login.jpg)
+![login](media/login.png)
 
 On your first visit you will need to create a Wacom ID which will give you full access to the resources:
 
-![create-wacom-id](media/create-wacom-id.jpg)
+![create-wacom-id](media/create-wacom-id.png)
 
 Simply complete the registration process:
 
-![register-wacom-id](media/register-wacom-id.jpg)
+![register-wacom-id](media/register-wacom-id.png)
 
 You will then have full access to the resources made available on the site:
 
-![resources](media/resources.jpg)
+![resources](media/resources.png)
 
 ### SDK Download
 
